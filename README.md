@@ -1,6 +1,6 @@
 # umtop — unified-memory top
 
-An htop-style terminal monitor for running LLMs on APUs with unified memory.
+A htop-style monitor for LLMs running on unified memory boxes.
 
 On these machines the CPU and GPU share one pool of RAM, so the usual tools don't
 answer the questions that matter: *how much memory has the GPU taken, which model

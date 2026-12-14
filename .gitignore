@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- Nuitka build output (./build.sh) ---
+/umtop
+*.bin
+*.build/
+*.dist/
+*.onefile-build/
+nuitka-crash-report.xml
+
+# --- Claude / Claude Code / AI-assistant files ---
+.claude/
+.claude-*/
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+.mcp.json
+.claudeignore
+*.claude
+.anthropic/
+
+# --- private notes ---
+umtop-TODO.md
+TODO.md
+
+# --- editors / OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store

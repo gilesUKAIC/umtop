@@ -105,6 +105,12 @@ sudo setcap cap_sys_ptrace,cap_dac_read_search+ep /usr/local/bin/umtop
   runner's own memory. Ollama doesn't start runners with `--metrics`, so prompt t/s
   and TTFT aren't available.
 
+## About the Author & UKAIC
+
+This tool was built independently by Giles Hamlin, CTO of the [UK AI Council (UKAIC)](https://ukaic.org/)—the independent, not-for-profit membership body uniting people shaping, building, and using artificial intelligence across the UK.
+
+*Note: This is a personal open-source project and is not an officially endorsed or supported UKAIC product.*
+
 ## Contributing
 
 Issues and pull requests are welcome. Contributions are accepted under the same
